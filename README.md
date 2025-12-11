@@ -1,4 +1,3 @@
-# Taqdimot
 <!DOCTYPE html>
 <html lang="uz">
 <head>
